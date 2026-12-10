@@ -70,7 +70,7 @@ yarn-error.log*
 # ============================================================
 # Important: Do NOT ignore
 #
-# AGENTS.md
+AGENTS.md
 # hugo.toml
 # go.mod / go.sum
 # package.json / package-lock.json
