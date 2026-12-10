@@ -1,6 +1,6 @@
 .layout {
   display: grid;
-  grid-template-columns: 14rem 1fr;
+  grid-template-columns: 11rem 1fr;
   grid-template-areas:
     "sidebar header"
     "sidebar main";
@@ -14,7 +14,7 @@
   flex-direction: column;
   position: fixed;
   top: 0;
-  width: 14rem;
+  width: 13rem;
   height: 100vh;
   background-color: var(--color-sidebar-bg);
   color: var(--color-text-main);
